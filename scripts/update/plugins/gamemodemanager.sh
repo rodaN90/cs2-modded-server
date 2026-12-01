@@ -8,7 +8,7 @@ PLUGIN_PATHS=(
     "game/csgo/addons/counterstrikesharp/plugins/PMM_GG1MapChooser"
     "game/csgo/addons/counterstrikesharp/shared/GameModeManager.Shared"
     "game/csgo/addons/counterstrikesharp/shared/ggmcAPI"
-    "game/csgo/addons/counterstrikesharp/shared/MenuManagerAPI"
+    "game/csgo/addons/counterstrikesharp/shared/MenuManagerApi"
     "game/csgo/cfg/actions/"
     "game/csgo/cfg/settings/"
     "game/csgo/cfg/warmup/"
@@ -51,7 +51,7 @@ plugin_apply() {
     copy_dir "$x/addons/counterstrikesharp/shared/ggmcAPI" \
              "game/csgo/addons/counterstrikesharp/shared/ggmcAPI"
     copy_dir "$x/addons/counterstrikesharp/shared/MenuManagerAPI" \
-             "game/csgo/addons/counterstrikesharp/shared/MenuManagerAPI"
+             "game/csgo/addons/counterstrikesharp/shared/MenuManagerApi"
 
     # CFG-Ordner
     copy_dir "$x/cfg/actions" \
