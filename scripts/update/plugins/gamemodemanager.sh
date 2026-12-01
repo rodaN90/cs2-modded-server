@@ -50,7 +50,7 @@ plugin_apply() {
              "game/csgo/addons/counterstrikesharp/shared/GameModeManager.Shared"
     copy_dir "$x/addons/counterstrikesharp/shared/ggmcAPI" \
              "game/csgo/addons/counterstrikesharp/shared/ggmcAPI"
-    copy_dir "$x/addons/counterstrikesharp/shared/MenuManagerAPI" \
+    copy_dir "$x/addons/counterstrikesharp/shared/MenuManagerApi" \
              "game/csgo/addons/counterstrikesharp/shared/MenuManagerApi"
 
     # CFG-Ordner
