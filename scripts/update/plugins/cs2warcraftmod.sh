@@ -3,7 +3,7 @@ PLUGIN_PATHS=(
 )
 
 plugin_assets() {
-    echo "warcraft-plugin-${NEW_VERSION}-win-x64.zip"
+    echo "warcraft-plugin-*-win-x64.zip"
 }
 
 plugin_preflight() {
