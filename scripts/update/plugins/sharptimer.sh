@@ -2,6 +2,7 @@ PLUGIN_PATHS=(
     "game/csgo/addons/counterstrikesharp/gamedata"
     "game/csgo/addons/counterstrikesharp/plugins/disabled/SharpTimer"
     "game/csgo/addons/counterstrikesharp/shared/SharpTimerAPI"
+    "game/csgo/cfg/SharpTimer"
 )
 
 plugin_assets() {
