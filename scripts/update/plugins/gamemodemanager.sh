@@ -15,7 +15,7 @@ PLUGIN_PATHS=(
 )
 
 plugin_assets() {
-    echo "GameModeManager_${NEW_VERSION}.zip"
+    echo "GameModeManager_v${NEW_VERSION}.zip"
 }
 
 plugin_preflight() {
