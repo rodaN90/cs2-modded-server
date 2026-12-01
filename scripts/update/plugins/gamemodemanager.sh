@@ -19,16 +19,8 @@ plugin_assets() {
 }
 
 plugin_preflight() {
-    require_dir "game/csgo/addons/counterstrikesharp/configs/plugins/GG1MapChooser"
-    require_dir "game/csgo/addons/counterstrikesharp/configs/plugins/MenuManagerCore"
-    require_dir "game/csgo/addons/counterstrikesharp/configs/plugins/PMM_GG1MapChooser"
     require_dir "game/csgo/addons/counterstrikesharp/plugins/GameModeManager"
-    require_dir "game/csgo/addons/counterstrikesharp/plugins/GG1MapChooser"
-    require_dir "game/csgo/addons/counterstrikesharp/plugins/MenuManagerCore"
-    require_dir "game/csgo/addons/counterstrikesharp/plugins/PMM_GG1MapChooser"
     require_dir "game/csgo/addons/counterstrikesharp/shared/GameModeManager.Shared"
-    require_dir "game/csgo/addons/counterstrikesharp/shared/ggmcAPI"
-    require_dir "game/csgo/addons/counterstrikesharp/shared/MenuManagerAPI"
 }
 
 plugin_apply() {
