@@ -15,7 +15,7 @@ plugin_preflight() {
 }
 
 plugin_apply() {
-    local x src_root
+    local x src_root f
     x=$(extract_asset "SharpTimer-*.zip")
 
     if [ -d "$x/addons" ]; then
@@ -29,12 +29,14 @@ plugin_apply() {
     require_dir "$src_root/addons/counterstrikesharp/shared/SharpTimerAPI"
     require_dir "$src_root/cfg/SharpTimer"
 
-    remove_path "game/csgo/addons/counterstrikesharp/gamedata/SharpTimer"
+    # Nur die .json-Datei(en) aus gamedata kopieren, ohne fremde gamedata-Dateien zu löschen
+    for f in "$src_root/addons/counterstrikesharp/gamedata/"*.json; do
+        [ -f "$f" ] && cp -f "$f" "game/csgo/addons/counterstrikesharp/gamedata/"
+    done
+
     remove_path "game/csgo/addons/counterstrikesharp/plugins/disabled/SharpTimer"
     remove_path "game/csgo/addons/counterstrikesharp/shared/SharpTimerAPI"
 
-    copy_dir "$src_root/addons/counterstrikesharp/gamedata/SharpTimer" \
-             "game/csgo/addons/counterstrikesharp/gamedata/SharpTimer"
     copy_dir "$src_root/addons/counterstrikesharp/plugins/SharpTimer" \
              "game/csgo/addons/counterstrikesharp/plugins/disabled/SharpTimer"
     copy_dir "$src_root/addons/counterstrikesharp/shared/SharpTimerAPI" \
