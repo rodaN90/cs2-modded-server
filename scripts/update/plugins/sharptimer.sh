@@ -5,7 +5,7 @@ PLUGIN_PATHS=(
 )
 
 plugin_assets() {
-    echo "RetakesPlugin-${NEW_VERSION}.zip"
+    echo "SharpTimer-${NEW_VERSION}.zip"
 }
 
 plugin_preflight() {
