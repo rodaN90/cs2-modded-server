@@ -4,5 +4,6 @@
     "Username": "",
     "Password": "",
     "TablePrefix": "",
-    "Port": 3306
+    "Port": 5432,
+    "SslMode": "Prefer"
 }
